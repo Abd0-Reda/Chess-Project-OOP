@@ -1,5 +1,0 @@
-cd "D:\projects\chessOrganized\Chess Project OOP\src"
-
-javac chess/Menu/MainMenu.java
-
-java chess.Menu.MainMenu
